@@ -58,7 +58,6 @@ This is a single-module project (no Maven submodules). The main components are:
 
 | Component | Type | Purpose |
 |-----------|------|---------|
-| `src/extension.ts` | TypeScript | Extension entry point; creates `LanguageClient`, spawns Java language server, configures LSP |
 | `src/jsl/bin/jsl-standalone` | Shell/Batch | Platform-specific launcher scripts for the embedded Java language server |
 | `src/jsl/lib/` | Java JARs | Bundled language server from `hu.blackbelt.judo.meta.jsl.server.embedded` |
 | `syntaxes/jsl.tmLanguage` | TextMate | Syntax highlighting grammar extracted from `judo-jsl-tmbundle` |
@@ -117,7 +116,6 @@ mvn clean install -DskipModules=true
 |------|---------|
 | `pom.xml` | Maven build: dependency management, frontend-maven-plugin config, profiles, version properties |
 | `package.json` | VS Code extension manifest: activation events, language contributions, npm scripts |
-| `src/tsconfig.json` | TypeScript config: target ES6, module CommonJS, output to `../out` |
 | `language-configuration.json` | JSL language rules: brackets, comments, auto-closing pairs |
 | `.vscode/launch.json` | Debug config: launches extension in new VS Code window |
 | `.github/workflows/build.yml` | Main CI pipeline: build, test, deploy, tag, release |
